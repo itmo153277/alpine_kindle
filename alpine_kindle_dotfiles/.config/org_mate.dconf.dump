@@ -43,6 +43,7 @@ idle-delay=15
 [marco/general]
 button-layout='menu:minimize,maximize,close'
 compositing-manager=true
+reduced-resources=true
 num-workspaces=1
 theme='HighContrast'
 

@@ -1,0 +1,7 @@
+[desktop/interface]
+toolkit-accessibility=true
+enable-animations=false
+
+[desktop/screensaver]
+embedded-keyboard-command='onboard --xid'
+embedded-keyboard-enabled=true

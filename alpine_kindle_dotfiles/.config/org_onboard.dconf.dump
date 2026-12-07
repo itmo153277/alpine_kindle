@@ -3,6 +3,7 @@ schema-version='2.3'
 system-theme-associations={'HighContrast': '/home/alpine/.local/share/onboard/themes/HighContrast.theme', 'HighContrastInverse': 'HighContrastInverse', 'LowContrast': 'LowContrast', 'ContrastHighInverse': 'HighContrastInverse', 'Default': ''}
 theme='/home/alpine/.local/share/onboard/themes/HighContrast.theme'
 use-system-defaults=false
+status-icon-left-click-action='toggle'
 xembed-onboard=true
 
 [auto-show]
