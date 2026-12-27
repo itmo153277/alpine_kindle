@@ -54,7 +54,7 @@ dbus-launch dconf load /org/onboard/ < ~/.config/org_onboard.dconf.dump
 rm ~/.config/*.dump\"
 echo '
 mouseid=\"\$(env DISPLAY=:1 xinput list --id-only \"Xephyr virtual mouse\")\"
-CHROMIUM_FLAGS='\''--force-device-scale-factor=2 --touch-devices='\''\$mouseid'\'' --disable-smooth-scrolling --enable-low-end-device-mode--force-prefers-reduced-motion --wm-window-animations-disabled --animation-duration-scale=0 --start-maximized'\''' > /etc/chromium/chromium.conf
+CHROMIUM_FLAGS='\''--force-device-scale-factor=2 --touch-devices='\''\$mouseid'\'' --disable-smooth-scrolling --enable-low-end-device-mode --force-prefers-reduced-motion --wm-window-animations-disabled --animation-duration-scale=0 --start-maximized'\''' > /etc/chromium/chromium.conf
 "
 STARTGUI='#!/bin/sh
 sleep 5
